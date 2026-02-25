@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-house",
+      "description": "Luxury modern villa with a pool",
+      "imageUrl": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjB2aWxsYXxlbnwwfHx8fDE3NzE5ODk1NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury villa"
+    },
+    {
+      "id": "apartment-1",
+      "description": "Modern apartment interior",
+      "imageUrl": "https://images.unsplash.com/photo-1662454419736-de132ff75638?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBhcGFydG1lbnR8ZW58MHx8fHwxNzcxOTIzMDE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern apartment"
+    },
+    {
+      "id": "house-1",
+      "description": "Cozy family home with garden",
+      "imageUrl": "https://images.unsplash.com/photo-1515516089376-88db1e26e9c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYW1pbHklMjBob3VzZXxlbnwwfHx8fDE3NzIwMjAwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family house"
+    },
+    {
+      "id": "house-2",
+      "description": "Suburban house with two garages",
+      "imageUrl": "https://images.unsplash.com/photo-1584738766473-61c083514bf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdWJ1cmJhbiUyMGhvbWV8ZW58MHx8fHwxNzcxOTUwODk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suburban home"
+    },
+    {
+      "id": "condo-1",
+      "description": "Modern high-rise condo",
+      "imageUrl": "https://images.unsplash.com/photo-1664813953289-7c3350f040e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBjb25kb3xlbnwwfHx8fDE3NzIwMjAwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern condo"
+    },
+    {
+      "id": "kitchen-1",
+      "description": "Chef's dream kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1632583824020-937ae9564495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc3MTk4NzA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    }
+  ]
 }
